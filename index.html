@@ -1,95 +1,605 @@
 <!DOCTYPE html>
-  <html>
-    <head>
-      <!--Import materialize.css-->
-      <meta charset="UTF-8">
-      <link type="text/css" rel="stylesheet" href="css/materialize.min.css"  media="screen,projection"/>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaime Vilca — Simplicity, Architecture &amp; AI Craft</title>
+  <meta name="description" content="Designing simple, enduring software—from real-time payment infrastructure to thoughtful AI systems and AI-native engineering workflows." />
+  <meta name="author" content="Jaime Vilca" />
 
-      <!--Let browser know website is optimized for mobile-->
-      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jaime Vilca — Quiet Craft for AI" />
+  <meta property="og:description" content="Simplicity, stillness, and craft for modern AI systems. Eleven years in mission-critical architecture and AI advisory." />
+  <meta property="og:url" content="https://jaimevilca.github.io/" />
+  <meta property="og:image" content="https://jaimevilca.github.io/assets/portrait-studio.jpg" />
 
-      <style type="text/css">
-      @media only screen and (min-width: 992px) {
-          .jDev {
-              margin-top: 80px;
-          }
-      }
-      </style>
-    </head>
+  <!-- Minimal Obsidian & Mist-Silver Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0F12'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23C8D3E0' font-family='Georgia,serif' font-size='30' letter-spacing='-1'%3Ejv%3C/text%3E%3C/svg%3E" />
 
+  <!-- 3-Tier Quiet Luxury Typography: Fraunces (Editorial Display + Italic), Inter (Clean Body), Fragment Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,50..100,0..1,300..420;1,9..144,50..100,0..1,300..400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
 
-    <body class="red darken-2">
-      <div class="row jDev">
-        <div class="col s12 offset-m3 m6 offset-l4 l4">
-          <div class="card">
-          	<span class="card-title activator grey-text text-darken-4"><i class="mdi-navigation-more-vert right"></i></span>
-          	<br>
-            <div class="center-align">
-              <img class="circle activator" src="images/profile2.jpg"><br>
-              <b><span class="card-title black-text ">Jaime Vilca</span></b><br>
-              <span class="grey-text darken-4 ">Developer &amp; Designer</span>
-            </div>
-            <br>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-            <div class="container"><div class="divider"></div></div>
+  <!-- Ultra-Thin Scroll Progress Thread -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-            <div class="card-content center-align">
-              <p>"The best way to predict your future is to create it." Abraham Lincoln</p>
-            </div>
-
-            <div class=" center-align">
-              <a href="http://www.twitter.com/_jaime_v"><img src="images/ico-twitter.png" width="40"></a> &nbsp;&nbsp;&nbsp;
-              <a href="http://www.instagram.com/_jaime_v"><img src="images/ico-instagram.png" width="40"></a>
-            </div>
-
-            <div class="card-reveal">
-	          <span class="card-title grey-text text-darken-4"> <i class="mdi-navigation-close right "></i></span>
-
-	          <h5 class="light center-align">Jaime Vilca</h5><br>
-
-
-            <ul class="collapsible popout" data-collapsible="accordion">
-              <li>
-                <div class="collapsible-header"><i class="mdi-social-person"></i>About me</div>
-                <div class="collapsible-body"><p>Curiosity, design and creativity. I am currently studying systems engineering. I like to learn and be inspired by new technologies, web development (front-end and back-end) and networks. My philosophy is to do things as simple as possible, but not simpler.</p></div>
-              </li>
-               <li>
-                <div class="collapsible-header"><i class="mdi-av-equalizer"></i>Skills</div>
-                <div class="collapsible-body">
-                	<ol>
-                		<li><blockquote>HTML5 &amp; CSS3 </blockquote></li>
-                		<li><blockquote>JavaScript, jQuery &amp; AngularJS<blockquote></li>
-                		<li><blockquote>PHP, Laravel &amp; MySQL<blockquote></li>
-                	</ol>
-                </div>
-              </li>
-              <li>
-                <div class="collapsible-header"><i class="mdi-maps-place"></i>Location</div>
-                <div class="collapsible-body"><p>Santo Domingo, EC</p></div>
-              </li>
-              <li>
-                <div class="collapsible-header"><i class="mdi-content-send"></i>Contact</div>
-                <div class="collapsible-body"><p>jaime_v@outlook.com</p></div>
-              </li>
-            </ul>
-	        </div>
-	 
-	     </div>
+  <!-- Whisper-Quiet Opening Curtain (0.8s) -->
+  <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
+    <div class="intro-inner">
+      <span class="intro-wordmark">jaime vilca</span>
+      <span class="intro-line"></span>
     </div>
   </div>
 
+  <!-- Fluid Ambient Cursor Ring (Desktop Pointer Only) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
 
-      <!--Import jQuery before materialize.js-->
-      <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-      <script type="text/javascript" src="js/materialize.min.js"></script>
+  <!-- =========================================================
+       MINIMAL OVERLAY HEADER
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="wordmark" aria-label="Jaime Vilca Home">
+      <span class="wordmark-text">jaime</span>
+      <svg class="wordmark-slash" viewBox="0 0 24 22" fill="none" aria-hidden="true">
+        <path d="M2 20L22 2" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+      </svg>
+    </a>
 
-      <script>
+    <div class="header-actions">
+      <nav class="header-links" aria-label="Primary Navigation">
+        <a href="#approach" class="mono-link link-underline">WORK</a>
+        <a href="#perspective" class="mono-link link-underline">PERSPECTIVE</a>
+        <a href="#background" class="mono-link link-underline">TRAJECTORY</a>
+        <button type="button" class="mono-link link-underline open-contact">CONTACT</button>
+      </nav>
 
-  $(function(){
-    $('.collapsible').collapsible({
-      accordion : false // A setting that changes the collapsible behavior to expandable instead of the default accordion style
-    });
-  });
-      </script>
-    </body>
-  </html>
+      <button type="button" class="menu-circle glass-pill" id="menu-toggle" aria-expanded="false" aria-controls="nav-overlay" aria-label="Toggle menu">
+        <span class="slash-bar"></span>
+        <span class="slash-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Minimal Full-Screen Navigation Overlay -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <p class="mono-micro overlay-eyebrow">JAIME VILCA · ARCHITECTURE &amp; AI ADVISORY</p>
+      <ul class="overlay-links" role="list">
+        <li><a href="#story" class="overlay-link">the premise</a></li>
+        <li><a href="#approach" class="overlay-link">work</a></li>
+        <li><a href="#perspective" class="overlay-link">perspective</a></li>
+        <li><a href="#background" class="overlay-link">trajectory</a></li>
+        <li><button type="button" class="overlay-link open-contact">contact</button></li>
+      </ul>
+      <div class="overlay-footer mono-micro">
+        <a href="https://www.linkedin.com/in/jaimevilca/" target="_blank" rel="noopener noreferrer" class="link-underline">LINKEDIN ↗</a>
+        <a href="https://github.com/jaimevilca" target="_blank" rel="noopener noreferrer" class="link-underline">GITHUB ↗</a>
+        <span id="overlay-clock">UIO · --:--</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Discreet Floating Action Pill (appears gently after scrolling past hero) -->
+  <button type="button" class="floating-connect glass-pill open-contact" id="floating-connect" aria-label="Start a conversation">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span>START A CONVERSATION</span>
+  </button>
+
+  <main id="main-content">
+    <!-- =========================================================
+         ACT 1 — HERO: OBSIDIAN CANVAS + NATURAL PROPORTION STUDIO PORTRAIT
+         ========================================================= -->
+    <section class="hero-wrap" id="hero">
+      <div class="hero-canvas framed-panel" id="hero-canvas">
+        <div class="atmosphere atmosphere--obsidian" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="pointer-glow" id="hero-glow"></div>
+          <svg class="hairline-arcs" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+            <path d="M-80 860 C 260 540, 540 340, 960 90" stroke="rgba(200,211,224,0.065)" stroke-width="1" />
+            <path d="M240 940 C 560 620, 880 420, 1440 120" stroke="rgba(242,241,236,0.045)" stroke-width="1" />
+          </svg>
+        </div>
+
+        <div class="hero-stage">
+          <!-- Scattered Quiet-Luxury Display Serif (with subtle scroll parallax) -->
+          <h1 class="hero-scattered" aria-label="Quiet craft for AI">
+            <span class="scatter-word scatter-1" id="p-word-1">quiet</span>
+            <span class="scatter-word scatter-2" id="p-word-2">craft</span>
+            <span class="scatter-word scatter-3" id="p-word-3">for <em>ai</em></span>
+          </h1>
+
+          <!-- Centered Seamless Retouched Studio Portrait (Natural Un-Elongated Proportions) -->
+          <figure class="hero-portal" id="p-portal">
+            <div class="portal-media">
+              <img
+                src="assets/portrait-studio.jpg"
+                alt="Jaime Vilca"
+                width="864"
+                height="1152"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+          </figure>
+
+          <!-- Bottom-Left Scroll Cue -->
+          <a href="#story" class="scroll-cue mono-micro" aria-label="Scroll to continue">
+            <span class="scroll-line" aria-hidden="true"></span>
+            <span>SCROLL</span>
+          </a>
+
+          <!-- Bottom-Right Concise Editorial Positioning -->
+          <div class="hero-sub">
+            <p class="hero-lead">
+              Designing simple, enduring software—from real-time payment infrastructure to thoughtful AI systems.
+            </p>
+            <div class="hero-sub-meta mono-micro">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>ARCHITECTURE · AI ADVISORY · CRAFT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT 2 — THE PREMISE: UNHURRIED SCROLL NARRATIVE
+         ========================================================= -->
+    <section class="story-track" id="story">
+      <div class="story-stage">
+        <svg class="story-motif" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+          <circle cx="520" cy="520" r="190" stroke="rgba(200,211,224,0.05)" stroke-width="1" />
+          <circle cx="520" cy="520" r="310" stroke="rgba(242,241,236,0.04)" stroke-width="1" />
+          <circle cx="520" cy="520" r="430" stroke="rgba(200,211,224,0.035)" stroke-width="1" />
+        </svg>
+
+        <div class="story-inner">
+          <div class="story-beat is-active" data-beat="0">
+            <span class="mono-micro beat-tag">THE PREMISE</span>
+            <p class="story-statement" id="sweep-1">
+              Complexity is easy to build. Simplicity in production is the real craft.
+            </p>
+          </div>
+
+          <div class="story-beat" data-beat="1">
+            <span class="mono-micro beat-tag">THE PERSPECTIVE</span>
+            <p class="story-statement" id="sweep-2">
+              Bringing calm architecture and creative clarity to the next era of AI.
+            </p>
+            <div class="story-cta">
+              <a href="#approach" class="pill-btn pill-mist">
+                <span class="pill-track">
+                  <span>EXPLORE THE WORK</span>
+                  <span aria-hidden="true">EXPLORE THE WORK</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT 3 — THREE QUIET CHAPTERS
+         ========================================================= -->
+    <section class="steps-track" id="approach">
+      <div class="steps-stage">
+        <div class="steps-grid">
+          <!-- Left: Staggered Mist-Silver Serif Chapters -->
+          <div class="steps-left">
+            <div class="step-heading is-active" data-step="0">
+              <span class="mono-micro step-num">01 / 03</span>
+              <h2 class="stagger-title mist-text">
+                <span style="--offset: 0em">thoughtful</span>
+                <span style="--offset: 0.72em"><em>ai</em></span>
+                <span style="--offset: 0.2em">systems</span>
+              </h2>
+            </div>
+
+            <div class="step-heading" data-step="1">
+              <span class="mono-micro step-num">02 / 03</span>
+              <h2 class="stagger-title mist-text">
+                <span style="--offset: 0.35em">creative</span>
+                <span style="--offset: 0em">speed,</span>
+                <span style="--offset: 0.65em"><em>without</em> noise</span>
+              </h2>
+            </div>
+
+            <div class="step-heading" data-step="2">
+              <span class="mono-micro step-num">03 / 03</span>
+              <h2 class="stagger-title mist-text">
+                <span style="--offset: 0.2em">calm</span>
+                <span style="--offset: 0.78em">built to</span>
+                <span style="--offset: 0.08em"><em>endure</em></span>
+              </h2>
+            </div>
+          </div>
+
+          <!-- Center: Minimalist Architectural Light Art Frame -->
+          <div class="steps-center">
+            <div class="light-frame">
+              <!-- Scene 0: Harness Architecture -->
+              <div class="light-scene is-active" data-step="0">
+                <div class="light-bg light-bg--one"></div>
+                <svg class="scene-geo geo-orbit" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+                  <rect x="44" y="64" width="232" height="292" rx="116" stroke="rgba(200,211,224,0.22)" stroke-width="1" />
+                  <rect x="76" y="102" width="168" height="216" rx="84" stroke="rgba(242,241,236,0.16)" stroke-width="1" />
+                  <circle cx="160" cy="210" r="38" stroke="rgba(200,211,224,0.48)" stroke-width="1" stroke-dasharray="3 5" class="spin-slow" />
+                  <circle cx="160" cy="210" r="4.5" fill="#C8D3E0" />
+                </svg>
+                <div class="scene-meta mono-micro">
+                  <span>HARNESS DESIGN · CONTEXT · EVALS</span>
+                  <span>01</span>
+                </div>
+              </div>
+
+              <!-- Scene 1: AI-Native Teams -->
+              <div class="light-scene" data-step="1">
+                <div class="light-bg light-bg--two"></div>
+                <svg class="scene-geo" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+                  <line x1="56" y1="130" x2="264" y2="130" stroke="rgba(242,241,236,0.14)" />
+                  <line x1="56" y1="210" x2="264" y2="210" stroke="rgba(200,211,224,0.3)" />
+                  <line x1="56" y1="290" x2="264" y2="290" stroke="rgba(242,241,236,0.14)" />
+                  <path d="M114 130 L202 210 L148 290" stroke="rgba(200,211,224,0.48)" stroke-width="1.2" />
+                  <circle cx="114" cy="130" r="5" fill="#F2F1EC" opacity="0.78" />
+                  <circle cx="202" cy="210" r="6.5" fill="#C8D3E0" />
+                  <circle cx="148" cy="290" r="5" fill="#F2F1EC" opacity="0.78" />
+                </svg>
+                <div class="scene-meta mono-micro">
+                  <span>CURSOR · CLAUDE · WORKFLOWS</span>
+                  <span>02</span>
+                </div>
+              </div>
+
+              <!-- Scene 2: Mission-Critical Systems -->
+              <div class="light-scene" data-step="2">
+                <div class="light-bg light-bg--three"></div>
+                <svg class="scene-geo" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+                  <path d="M58 320 L160 108 L262 320" stroke="rgba(200,211,224,0.3)" stroke-width="1" />
+                  <path d="M98 320 L160 190 L222 320" stroke="rgba(242,241,236,0.16)" stroke-width="1" />
+                  <line x1="46" y1="320" x2="274" y2="320" stroke="rgba(242,241,236,0.22)" />
+                  <circle cx="160" cy="252" r="16" fill="rgba(200,211,224,0.16)" />
+                  <circle cx="160" cy="252" r="4.5" fill="#F2F1EC" />
+                </svg>
+                <div class="scene-meta mono-micro">
+                  <span>INSTANT PAYMENTS · ISO 20022 · CLOUD</span>
+                  <span>03</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Poised Editorial Copy + Vertical Capsule Rail -->
+          <div class="steps-right">
+            <div class="steps-copy-wrap">
+              <div class="step-copy is-active" data-step="0">
+                <p class="step-desc">
+                  Models evolve quickly. What lasts is the architecture around them—clear context, intentional tools, and quiet dependability.
+                </p>
+                <button type="button" class="pill-btn pill-mist open-contact" data-topic="harness">
+                  <span class="pill-track">
+                    <span>EXPLORE AI ADVISORY</span>
+                    <span aria-hidden="true">EXPLORE AI ADVISORY</span>
+                  </span>
+                </button>
+              </div>
+
+              <div class="step-copy" data-step="1">
+                <p class="step-desc">
+                  Guiding engineering teams into AI-native workflows with Cursor and Claude—amplifying creativity and momentum without losing taste.
+                </p>
+                <button type="button" class="pill-btn pill-mist open-contact" data-topic="team">
+                  <span class="pill-track">
+                    <span>ADVISE YOUR TEAM</span>
+                    <span aria-hidden="true">ADVISE YOUR TEAM</span>
+                  </span>
+                </button>
+              </div>
+
+              <div class="step-copy" data-step="2">
+                <p class="step-desc">
+                  Rooted in eleven years of real-time financial platforms and cloud architecture—where stillness, trust, and precision matter every second.
+                </p>
+                <a href="#background" class="pill-btn pill-mist">
+                  <span class="pill-track">
+                    <span>VIEW TRAJECTORY</span>
+                    <span aria-hidden="true">VIEW TRAJECTORY</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="step-rail" role="tablist" aria-label="Work chapters">
+              <button type="button" class="rail-seg is-active" data-goto-step="0" aria-label="Thoughtful AI Systems" aria-selected="true"></button>
+              <button type="button" class="rail-seg" data-goto-step="1" aria-label="Creative Speed" aria-selected="false"></button>
+              <button type="button" class="rail-seg" data-goto-step="2" aria-label="Calm Architecture" aria-selected="false"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT 4 — QUIET PERSPECTIVE: FROSTED GLASS CURVE CARD
+         ========================================================= -->
+    <section class="perspective-wrap" id="perspective">
+      <div class="perspective-canvas framed-panel">
+        <div class="atmosphere atmosphere--slate" aria-hidden="true">
+          <div class="orb orb-slate-1"></div>
+          <div class="orb orb-slate-2"></div>
+        </div>
+
+        <div class="perspective-grid">
+          <div class="perspective-left reveal">
+            <h2 class="stagger-title alabaster-text">
+              <span style="--offset: 0.25em">clarity</span>
+              <span style="--offset: 0em"><em>compounds</em></span>
+              <span style="--offset: 0.55em">over time</span>
+            </h2>
+            <p class="perspective-lead">
+              Shortcuts fade quickly. Thoughtful systems grow quieter, faster, and sharper with every iteration.
+            </p>
+            <button type="button" class="pill-btn pill-mist open-contact" data-topic="harness">
+              <span class="pill-track">
+                <span>START A CONVERSATION</span>
+                <span aria-hidden="true">START A CONVERSATION</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="glass-chart-card reveal" id="glass-card">
+            <div class="card-glow" id="card-glow" aria-hidden="true"></div>
+            <div class="chart-top">
+              <span class="mono-micro">SYSTEM MATURITY · DAY</span>
+              <div class="horizon-group" role="radiogroup" aria-label="Horizon">
+                <button type="button" class="horizon-btn" data-horizon="30" role="radio" aria-checked="false">30</button>
+                <button type="button" class="horizon-btn" data-horizon="90" role="radio" aria-checked="false">90</button>
+                <button type="button" class="horizon-btn is-active" data-horizon="180" role="radio" aria-checked="true">180</button>
+              </div>
+            </div>
+
+            <div class="chart-stage">
+              <svg class="curve-svg" id="curve-svg" viewBox="0 0 420 200" fill="none" aria-hidden="true">
+                <line x1="8" y1="186" x2="412" y2="186" stroke="rgba(242,241,236,0.1)" stroke-width="1" />
+                <path id="curve-harness" class="draw-curve" d="M12 154 C 130 140, 260 92, 404 16" stroke="#C8D3E0" stroke-width="1.8" stroke-linecap="round" />
+                <path id="curve-adhoc" class="draw-curve" d="M12 162 C 140 144, 265 116, 404 130" stroke="#F2F1EC" stroke-width="1.4" stroke-linecap="round" opacity="0.55" />
+                <circle id="dot-harness" cx="404" cy="16" r="3.4" fill="#C8D3E0" />
+                <circle id="dot-adhoc" cx="404" cy="130" r="2.8" fill="#F2F1EC" opacity="0.65" />
+              </svg>
+
+              <div class="chart-figures" aria-live="polite">
+                <div class="fig-row fig-mist">
+                  <span class="fig-num" id="fig-harness">97</span><span class="fig-unit">%</span>
+                </div>
+                <div class="fig-row fig-muted">
+                  <span class="fig-num" id="fig-adhoc">44</span><span class="fig-unit">%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-footer mono-micro">
+              <div class="chart-legend">
+                <div><span class="legend-dash legend-dash--mist"></span><span>INTENTIONAL AI HARNESS</span></div>
+                <div><span class="legend-dash legend-dash--muted"></span><span>IMPROVISED PROMPTING</span></div>
+              </div>
+              <span class="chart-note" id="bench-detail">ILLUSTRATIVE · DAY 180</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT 4.5 — QUIET EXECUTIVE PROOF STRIP
+         ========================================================= -->
+    <section class="proof-strip" aria-label="Selected Highlights">
+      <div class="proof-inner">
+        <div class="proof-cell reveal">
+          <span class="proof-figure">11+ <span class="proof-sub">yrs</span></span>
+          <span class="proof-label mono-micro">ARCHITECTURE &amp; SOFTWARE CRAFT</span>
+        </div>
+        <div class="proof-cell reveal">
+          <span class="proof-figure">ISO <em>20022</em></span>
+          <span class="proof-label mono-micro">REAL-TIME PAYMENT SYSTEMS</span>
+        </div>
+        <div class="proof-cell reveal">
+          <span class="proof-figure">AI <em>Harness</em></span>
+          <span class="proof-label mono-micro">PRODUCTION AGENTS · CURSOR · CLAUDE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACT 5A — TRAJECTORY: 3-ACT EDITORIAL ARC (WARM ARCHITECTURAL PAPER)
+         ========================================================= -->
+    <section class="paper-wrap" id="background">
+      <div class="paper-panel">
+        <div class="paper-inner">
+          <!-- Top Editorial Header -->
+          <div class="traj-head reveal">
+            <div class="traj-head-left">
+              <span class="mono-micro ink-muted">TRAJECTORY</span>
+              <h2 class="stagger-title ink-text">
+                <span style="--offset: 0em">a decade</span>
+                <span style="--offset: 0.48em">of <em>quiet</em> craft</span>
+              </h2>
+            </div>
+
+            <div class="traj-head-right">
+              <p class="paper-lead">
+                From foundational software to real-time global payment platforms—now helping teams shape what comes next with AI.
+              </p>
+              <button type="button" class="pill-btn pill-dark open-contact">
+                <span class="pill-track">
+                  <span>GET IN TOUCH</span>
+                  <span aria-hidden="true">GET IN TOUCH</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Horizontal Architectural Arc + 3 Story Chapters -->
+          <div class="traj-arc">
+            <article class="traj-chapter reveal">
+              <div class="traj-axis">
+                <span class="traj-node" aria-hidden="true"></span>
+                <span class="traj-rule" aria-hidden="true"></span>
+                <span class="traj-years mono-micro">2015 — 2019</span>
+              </div>
+              <span class="traj-step mono-micro">CHAPTER 01</span>
+              <h3 class="traj-title"><em>Foundations</em></h3>
+              <p class="traj-org mono-micro">PUCE · SOFTWARE ENGINEER</p>
+              <p class="traj-desc">
+                Full-stack systems, databases, and design thinking—building the product craft beneath everything that followed.
+              </p>
+            </article>
+
+            <article class="traj-chapter reveal">
+              <div class="traj-axis">
+                <span class="traj-node traj-node--live" aria-hidden="true"></span>
+                <span class="traj-rule" aria-hidden="true"></span>
+                <span class="traj-years mono-micro">2019 — PRESENT</span>
+              </div>
+              <span class="traj-step mono-micro">CHAPTER 02</span>
+              <h3 class="traj-title"><em>Scale</em></h3>
+              <p class="traj-org mono-micro">MONTRAN · TECHNICAL &amp; TEAM LEAD</p>
+              <p class="traj-desc">
+                Leading architecture and teams behind real-time Instant Payments, ISO 20022, and cloud-native financial platforms.
+              </p>
+            </article>
+
+            <article class="traj-chapter traj-chapter--featured reveal">
+              <div class="traj-axis">
+                <span class="traj-node traj-node--live" aria-hidden="true"></span>
+                <span class="traj-rule" aria-hidden="true"></span>
+                <span class="traj-years mono-micro">2024 — PRESENT</span>
+              </div>
+              <span class="traj-step mono-micro">CHAPTER 03</span>
+              <h3 class="traj-title"><em>What’s Next</em></h3>
+              <p class="traj-org mono-micro">INDEPENDENT · AI SYSTEMS ADVISOR</p>
+              <p class="traj-desc">
+                Partnering with teams on AI harnesses, Cursor and Claude workflows, and dependable agent architectures.
+              </p>
+            </article>
+          </div>
+
+          <!-- Quiet Academic Colophon Strip -->
+          <div class="traj-edu reveal">
+            <span class="mono-micro ink-muted traj-edu-label">EDUCATION</span>
+            <div class="traj-edu-grid">
+              <div class="traj-edu-item">
+                <span class="traj-degree">M.Sc. in Cloud Apps</span>
+                <span class="traj-school mono-micro">UNIVERSIDAD REY JUAN CARLOS · SPAIN</span>
+              </div>
+              <div class="traj-edu-item">
+                <span class="traj-degree">B.Eng. in Systems Engineering</span>
+                <span class="traj-school mono-micro">PONTIFICIA UNIVERSIDAD CATÓLICA DEL ECUADOR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       ACT 5B — SERENE OBSIDIAN FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="footer-night framed-panel">
+      <div class="atmosphere atmosphere--night" aria-hidden="true">
+        <div class="star-field"></div>
+        <svg class="night-arch" viewBox="0 0 1200 360" fill="none" preserveAspectRatio="xMidYMax slice">
+          <path d="M180 360 L600 130 L1020 360" stroke="rgba(200,211,224,0.1)" stroke-width="1" />
+          <path d="M320 360 L600 212 L880 360" stroke="rgba(242,241,236,0.06)" stroke-width="1" />
+        </svg>
+      </div>
+
+      <div class="footer-top reveal">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-wordmark" aria-label="Back to top">
+            <span>jaime</span>
+            <svg class="wordmark-slash" viewBox="0 0 24 22" fill="none" aria-hidden="true">
+              <path d="M2 20L22 2" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+            </svg>
+          </a>
+          <p class="footer-tagline">Simplicity, stillness, and craft for modern AI.</p>
+        </div>
+
+        <div class="footer-cols mono-micro">
+          <div class="footer-col">
+            <a href="#approach" class="link-underline">WORK</a>
+            <a href="#perspective" class="link-underline">PERSPECTIVE</a>
+            <a href="#background" class="link-underline">TRAJECTORY</a>
+            <button type="button" class="open-contact footer-btn-link link-underline">CONTACT</button>
+          </div>
+          <div class="footer-col">
+            <a href="https://www.linkedin.com/in/jaimevilca/" target="_blank" rel="noopener noreferrer" class="link-underline">LINKEDIN ↗</a>
+            <a href="https://github.com/jaimevilca" target="_blank" rel="noopener noreferrer" class="link-underline">GITHUB ↗</a>
+          </div>
+          <div class="footer-col footer-col--time">
+            <span class="time-city">UIO · ECU</span>
+            <span id="live-clock">--:--</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-strip mono-micro">
+      <span>©<span id="current-year">2026</span> JAIME VILCA</span>
+      <span>ECUADOR · REMOTE WORLDWIDE</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MINIMAL FROSTED GLASS CONTACT MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="contact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="mono-micro">CONTACT</span>
+        <button type="button" class="modal-close mono-micro" id="modal-close" aria-label="Close">ESC ✕</button>
+      </div>
+
+      <h2 class="modal-title mist-text" id="modal-title">start a <em>conversation</em></h2>
+      <p class="modal-sub">
+        Choose a theme to copy a short opening note, or connect directly on LinkedIn.
+      </p>
+
+      <div class="modal-topics" role="group" aria-label="Topic">
+        <button type="button" class="topic-pill is-active" data-topic="harness">AI HARNESS</button>
+        <button type="button" class="topic-pill" data-topic="team">TEAM ENABLEMENT</button>
+        <button type="button" class="topic-pill" data-topic="systems">ARCHITECTURE</button>
+      </div>
+
+      <div class="modal-preview">
+        <p class="preview-body" id="brief-body">
+          Hi Jaime — we’re shaping AI systems for production and would love your perspective on architecture, clarity, and reliability.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <a href="https://www.linkedin.com/in/jaimevilca/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-mist pill-full">
+          <span class="pill-track">
+            <span>CONNECT ON LINKEDIN ↗</span>
+            <span aria-hidden="true">CONNECT ON LINKEDIN ↗</span>
+          </span>
+        </a>
+        <button type="button" class="pill-btn pill-ghost pill-full" id="copy-brief-btn">
+          COPY NOTE
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
